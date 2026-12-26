@@ -10,8 +10,15 @@ export const siteConfig = {
   },
   aboutMe:
     "I am a Software Engineer with a strong background in mathematical computation, having worked on low-latency trading simulators and large-scale system architectures. I have experience with C++, Python, and various frameworks, and I focus on developing scalable, efficient, and robust systems. I also lead research projects to improve the robustness of AI models using transfer learning and adversarial testing.",
-  skills: ["C++", "Python", "SQL", "GoogleTest", "TypeScript", "React", "TensorFlow", "Docker", "AWS", "Linux"],
+  skills: ["C++", "Python", "SQL", "GoogleTest", "TypeScript", "React", "TensorFlow", "Docker", "Google Cloud", "Linux"],
   projects: [
+    {
+      name: "Preon: Native Code Editor",
+      description:
+        "A small macOS code editor for interview practice, with C++ and Python language support, a test runner and 177 practice problems. I designed and directed it, and built it with AI coding agents.",
+      link: "https://github.com/ali-soomro/preon",
+      skills: ["Rust", "GPUI", "Tree-sitter", "LSP", "Concurrency"],
+    },
     {
       name: "Low-Latency Trading Simulator",
       description:
@@ -35,6 +42,17 @@ export const siteConfig = {
     },
   ],
   experience: [
+    {
+      company: "Yara",
+      title: "Founding Engineer, AI Agents",
+      dateRange: "Feb 2026 - Present",
+      location: "Remote, United Kingdom",
+      bullets: [
+        "Sole author of the negotiation agent, a Python/FastAPI/Redis service that negotiates bills with providers over messaging and live phone calls.",
+        "Designed the agent's state layer for crash safety and concurrency, with a persisted state machine, idempotency keys and atomic writes.",
+        "Built an LLM evaluation suite that gates every prompt change, and an autonomous QA agent that tests the real iOS app.",
+      ],
+    },
     {
       company: "Afiniti",
       title: "Software Engineer (part-time)",
@@ -65,7 +83,7 @@ export const siteConfig = {
       dateRange: "",
       achievements: [
         "Foundations of Artificial Intelligence",
-        "Machine Learning for Domain Specialisists",
+        "Machine Learning for Domain Specialists",
         "Machine Learning for Visual Computing",
         "AI For Sustainable Development",
         "AI For Biomedicine and Healthcare",
